@@ -1,0 +1,13 @@
+version: 2
+
+# Nur Sicherheitsupdates, gebündelt. Limit 0 schaltet reguläre Versionsupdates ab.
+updates:
+  - package-ecosystem: npm
+    directory: /dashboard
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        update-types: [minor, patch]
